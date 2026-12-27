@@ -1,5 +1,10 @@
 # VORTEX — Day 23 / 60
 
+[![Watch the demo](media/poster.jpg)](media/demo.mp4)
+
+▶ **[Watch the demo video](media/demo.mp4)**
+
+
 A premium dark-mode 3D point cloud analytics Streamlit application featuring a large interactive 3D viewport, DBSCAN clustering, nearest-neighbour distances, geometry inspection, and export.
 
 ## Run (Windows PowerShell)
